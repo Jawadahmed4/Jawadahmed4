@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 🔭 I’m currently working on **Fullstops website on hospital**
+- 🔭 I’m currently working on **Fullstack website on hospital**
 
 - 🌱 I’m currently learning **C++ and PHP**
 
